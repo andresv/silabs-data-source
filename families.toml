@@ -27,3 +27,8 @@ url = "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlat
 name = "EFM32GG"
 version = "4.4.0"
 url = "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32GG_DFP.4.4.0.pack"
+
+[[family]]
+name = "EFM32PG26"
+version = "2026.6.2"
+url = "https://www.silabs.com/documents/public/cmsis-packs/SiliconLabs.GeckoPlatform_EFM32PG26_DFP.2026.6.2.pack"
